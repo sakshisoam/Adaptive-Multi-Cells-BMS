@@ -37,7 +37,7 @@ An ESP32-based simulated Battery Management System (BMS) designed to monitor fou
 - Pack Failure
 
 ## Project Simulation
-The complete project is simulated using Wokwi and connected to the Blynk IoT dashboard for remote monitoring.
+https://wokwi.com/projects/479833817255181313?utm_source=chatgpt.com
 
 ## Author
 Sakshi Soam
