@@ -37,7 +37,7 @@ An ESP32-based simulated Battery Management System (BMS) designed to monitor fou
 - Pack Failure
 
 ## Project Simulation
-https://wokwi.com/projects/479833817255181313?utm_source=chatgpt.com
+https://wokwi.com/projects/479833817255181313
 
 ## Author
 Sakshi Soam
